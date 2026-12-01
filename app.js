@@ -69,20 +69,34 @@
 
   // Scope Estimator
   const form = $('#est-form'), slocIn = $('#est-sloc'), tri = $('#est-tri'), rev = $('#est-rev'),
-    stackSel = $('#est-stack'), mvpSel = $('#est-mvp'), repoIn = $('#est-repo');
+    stackSel = $('#est-stack'), mvpSel = $('#est-mvp'), retSel = $('#est-ret'), repoIn = $('#est-repo');
 
   function updateEstimate() {
-    const isMvp = form.elements.mode.value === 'mvp', stack = stackSel.value, sloc = +slocIn.value,
+    const mode = form.elements.mode.value, isMvp = mode === 'mvp', isRet = mode === 'retainer',
+      stack = stackSel.value, sloc = +slocIn.value,
       repo = repoIn.value.trim() || '<attach repo URL or spec>';
     $('#sloc-out').textContent = `${sloc.toLocaleString('en-US')} SLOC`;
-    $('#sloc-grp').hidden = isMvp;
+    $('#sloc-grp').hidden = isMvp || isRet;
     $('#mvp-grp').hidden = !isMvp;
-    $('#row-tri').hidden = isMvp;
-    $('#row-rev').hidden = isMvp || tri.checked;
+    $('#ret-grp').hidden = !isRet;
+    $('#row-tri').hidden = isMvp || isRet;
+    $('#row-rev').hidden = isMvp || isRet || tri.checked;
     $('#rev-note').textContent = sloc > 1500 ? 'already included in Full Audit ($0 extra)' : '+$50 USDC on Sprint; included in Full';
 
     let tier, price, sla, badge, items;
-    if (isMvp) {
+    if (isRet) {
+      const r = retSel.value;
+      if (r === 'upgrade') {
+        tier = '48h Upgrade Pre-Audit Sprint'; price = '$499 USDC'; sla = 'Delivery: 48h'; badge = 'RELEASE GATE';
+        items = [`Targeted mainnet/UUPS upgrade review (${stack})`, 'Executable Foundry/Rust/Node exploit & invariant PoCs', 'Minimal unified .patch diffs + post-fix re-verify'];
+      } else if (r === 'multi') {
+        tier = 'Continuous PR Retainer (Multi-Repo)'; price = '$2,000/mo USDC'; sla = '24h PR SLA'; badge = 'SERIES A / MULTI-REPO';
+        items = [`Multi-repo security coverage (${stack})`, 'Priority 24h PR-diff reviews + regression invariants', 'Direct Telegram/Slack channel, cancel anytime'];
+      } else {
+        tier = 'Continuous PR Security Retainer'; price = '$1,200/mo USDC'; sla = '24h PR SLA'; badge = 'SEED / SERIES A';
+        items = [`Up to 4 PR-diff security reviews / month (${stack})`, 'Executable Foundry/Rust/Node regression invariants', 'Direct Telegram/Slack channel, cancel anytime'];
+      }
+    } else if (isMvp) {
       const c = mvpSel.value === 'combo';
       tier = c ? 'Web3 MVP + Pre-Audit Bundle' : '24h Web3 / AI MVP';
       price = c ? '$498 USDC' : '$299 USDC';
@@ -110,7 +124,7 @@
     ul.innerHTML = '';
     items.forEach((t) => { const li = document.createElement('li'); li.textContent = t; ul.append(li); });
 
-    const scope = isMvp ? `Scope: ${mvpSel.options[mvpSel.selectedIndex].text}` : `Scope: ~${sloc.toLocaleString('en-US')} SLOC${tri.checked ? ' (Free Mini-Triage first)' : ''}`;
+    const scope = isRet ? `Scope: ${retSel.options[retSel.selectedIndex].text}` : isMvp ? `Scope: ${mvpSel.options[mvpSel.selectedIndex].text}` : `Scope: ~${sloc.toLocaleString('en-US')} SLOC${tri.checked ? ' (Free Mini-Triage first)' : ''}`;
     const brief = [`Shield24 Request — ${tier}`, `Quote: ${price} (${sla})`, `Stack: ${stack}`, scope, `Target: ${repo}`, 'Settlement: Base/EVM or Solana USDC after written scope confirmation.'].join('\n');
     $('#s-brief').textContent = brief;
     $('#est-mail').href = `mailto:ngominhtam1998@gmail.com?subject=${encodeURIComponent(`Shield24 Request: ${tier}`)}&body=${encodeURIComponent(brief)}`;
@@ -122,9 +136,16 @@
 
   $$('[data-tier]').forEach((b) => b.addEventListener('click', () => {
     const t = b.dataset.tier;
-    form.elements.mode.value = t === 'mvp' ? 'mvp' : 'audit';
-    if (t === 'mvp') mvpSel.value = 'std';
-    else { tri.checked = t === 'triage'; rev.checked = false; slocIn.value = t === 'triage' ? '450' : t === 'sprint' ? '1200' : '2800'; }
+    if (t === 'retainer' || t === 'upgrade') {
+      form.elements.mode.value = 'retainer';
+      retSel.value = t === 'upgrade' ? 'upgrade' : 'std';
+    } else if (t === 'mvp') {
+      form.elements.mode.value = 'mvp';
+      mvpSel.value = 'std';
+    } else {
+      form.elements.mode.value = 'audit';
+      tri.checked = t === 'triage'; rev.checked = false; slocIn.value = t === 'triage' ? '450' : t === 'sprint' ? '1200' : '2800';
+    }
     updateEstimate();
     $('#estimator').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
