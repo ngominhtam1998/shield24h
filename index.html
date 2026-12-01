@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shield24 — 24-Hour Smart Contract Pre-Audit &amp; Web3 MVP Engineering</title>
+<meta name="description" content="Fixed-price 24-hour smart contract pre-audits with executable Foundry invariant tests, minimal .patch diffs, and Web3/AI MVPs by independent engineer Ngo Minh Tam.">
+<meta property="og:title" content="Shield24 — 24-Hour Smart Contract Pre-Audit & Web3 MVP Engineering">
+<meta property="og:description" content="Foundry invariant tests + minimal patches in 24h ($199-$399 USDC), or fixed-price Web3/AI MVPs ($299 USDC). Free 15-min mini-triage first.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ngominhtam1998.github.io/shield24h/">
+<meta name="theme-color" content="#090b0e">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23090b0e'/%3E%3Cpath d='M16 4l10 4v7.5c0 6.2-4.2 10.6-10 12.5-5.8-1.9-10-6.3-10-12.5V8l10-4z' fill='none' stroke='%2334d399' stroke-width='2.2'/%3E%3Cpath d='M11.5 16.2l3 3 6-6.4' fill='none' stroke='%23eceff4' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="hdr">
+<div class="wrap hdr-in">
+<a class="brand" href="#top" aria-label="Shield24 home">
+<svg width="21" height="21" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 4.4v8.2c0 6.8-4.6 11.6-11 13.7C9.6 27.2 5 22.4 5 15.6V7.4L16 3z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M11.2 16.2l3.2 3.2 6.4-6.8" fill="none" stroke="#34d399" stroke-width="2.2"/></svg>
+<span>SHIELD<span class="em">24</span></span>
+</a>
+<nav class="nav" aria-label="Primary">
+<a href="#packages">Packages</a><a href="#estimator">Estimator</a><a href="#sample-report">Sample Report</a><a href="#proof">Proof of Work</a><a href="#engage">Engage</a>
+</nav>
+<a class="btn btn-p btn-sm" href="#engage">Free Mini-Triage</a>
+</div>
+</header>
+<main id="main">
+<section id="top" class="hero">
+<div class="wrap">
+<div class="hero-meta"><span class="dot" aria-hidden="true"></span>SOLO ENGINEER · NGO MINH TAM · VIETNAM (UTC+7) · 24H TURNAROUND</div>
+<h1>24-Hour Smart Contract Pre-Audits &amp; Fixed-Price Web3 MVPs.</h1>
+<p class="lead">Built for indie DeFi &amp; Web3 founders preparing for mainnet launch or hackathon demos who cannot justify <strong>$15k–$50k</strong> audit firms. Get executable Foundry/Node invariant PoCs, minimal unified <code>.patch</code> diffs, or a tested full-stack MVP directly from one engineer.</p>
+<div class="row-gap">
+<a class="btn btn-p" href="#estimator">Estimate Scope &amp; Book</a>
+<button type="button" class="btn btn-s" id="open-sample-modal">Inspect Sample Report</button>
+<a class="btn btn-g mono" href="https://t.me/tamngo225" target="_blank" rel="noopener">Telegram @tamngo225 &rarr;</a>
+</div>
+<dl class="metrics" aria-label="Verified public track record">
+<div><dt>Public Passing Tests</dt><dd>189 / 189</dd></div>
+<div><dt>Published Fuzz Runs</dt><dd>11,744+</dd></div>
+<div><dt>Pre-Audit SLA</dt><dd>24 Hours</dd></div>
+<div><dt>Upfront Mini-Triage</dt><dd>$0 USDC</dd></div>
+</dl>
+</div>
+</section>
+<section id="packages" class="sec">
+<div class="wrap">
+<div class="sec-head">
+<p class="eyebrow">01 / FIXED-PRICE PACKAGES</p>
+<h2>Transparent scope. Direct USDC settlement. Zero agency overhead.</h2>
+<p class="sub">Pay in Base/EVM or Solana USDC/USDT only after written scope confirmation. Start with the free 15-minute mini-triage first.</p>
+</div>
+<div class="grid-3">
+<article class="card pkg">
+<div>
+<span class="badge">TIER 01 · ZERO RISK</span>
+<h3>Free Mini-Triage</h3>
+<div class="price-row"><span class="price">$0</span><span class="unit">15-min scan</span></div>
+<p class="desc">Fast scan of 1 public core contract so you verify signal before paying anything.</p>
+<ul class="checks">
+<li>1 core contract in a public repo (<code>&le; 500 SLOC</code>)</li>
+<li>1 verified invariant gap or state-machine risk note</li>
+<li>Exact SLOC count &amp; fixed quote if you proceed</li>
+<li>Zero obligation, no sales calls, no Stripe fees</li>
+</ul>
+</div>
+<div class="pkg-ft"><button type="button" class="btn btn-s btn-full" data-tier="triage">Request Free Mini-Triage</button></div>
+</article>
+<article class="card pkg pkg-hi">
+<div>
+<span class="badge badge-em">TIER 02 · MOST POPULAR</span>
+<h3>24h Pre-Audit Sprint</h3>
+<div class="price-row"><span class="price">$199</span><span class="unit">USDC · 24h SLA</span></div>
+<p class="desc">Pre-launch review targeting accounting drift, reentrancy, access control, and state bugs.</p>
+<ul class="checks">
+<li>Up to <code>1,500 SLOC</code> Solidity/EVM or Solana Anchor/TS</li>
+<li>Executable Foundry or Node regression PoC tests</li>
+<li>Minimal unified <code>.patch</code> diffs + Markdown report</li>
+<li>Delivered directly within 24 hours</li>
+</ul>
+</div>
+<div class="pkg-ft"><button type="button" class="btn btn-p btn-full" data-tier="sprint">Configure 24h Sprint</button></div>
+</article>
+<article class="card pkg">
+<div>
+<div class="switch" role="tablist" aria-label="Tier 03 track">
+<button type="button" class="sw-btn on" role="tab" aria-selected="true" id="t3-a" aria-controls="p3-a" data-t3="full">Full Audit · $399</button>
+<button type="button" class="sw-btn" role="tab" aria-selected="false" id="t3-m" aria-controls="p3-m" data-t3="mvp">Web3 MVP · $299</button>
+</div>
+<div id="p3-a" role="tabpanel" aria-labelledby="t3-a">
+<h3>Full Audit + Fuzz Suite</h3>
+<div class="price-row"><span class="price">$399</span><span class="unit">USDC · 24–48h</span></div>
+<p class="desc">Multi-contract stateful Foundry invariant fuzzing plus post-patch fix re-verification.</p>
+<ul class="checks">
+<li>Up to <code>4,000 SLOC</code> multi-contract scope</li>
+<li>Stateful Foundry handler &amp; invariant fuzzing suite</li>
+<li>Minimal unified <code>.patch</code> diffs + Markdown report</li>
+<li>1 full fix re-verification pass included</li>
+</ul>
+</div>
+<div id="p3-m" role="tabpanel" aria-labelledby="t3-m" hidden>
+<h3>24h Web3 / AI MVP</h3>
+<div class="price-row"><span class="price">$299</span><span class="unit">USDC · 24–48h</span></div>
+<p class="desc">Full-stack Web3 or AI MVP shipped cleanly for testnet demos, grants, or launch.</p>
+<ul class="checks">
+<li>Smart contracts (Foundry/Anchor/Gno) + tests</li>
+<li>React/Vite or zero-bloat web frontend</li>
+<li>Live public testnet deployment &amp; verified ABI</li>
+<li>Reproducible README + clean Git handoff</li>
+</ul>
+</div>
+</div>
+<div class="pkg-ft"><button type="button" class="btn btn-s btn-full" id="t3-cta" data-tier="full">Configure Full Audit</button></div>
+</article>
+</div>
+</div>
+</section>
+<section id="estimator" class="sec sec-alt">
+<div class="wrap">
+<div class="sec-head">
+<p class="eyebrow">02 / INTERACTIVE SCOPE ESTIMATOR</p>
+<h2>Calculate fixed quote &amp; generate a ready-to-send brief.</h2>
+<p class="sub">Pick your scope to compute an instant fixed USDC quote and copyable brief for Telegram or email.</p>
+</div>
+<div class="grid-est">
+<form class="card pad" id="est-form" aria-label="Scope estimator">
+<fieldset class="fg">
+<legend class="fl">Engagement Mode</legend>
+<div class="seg">
+<label><input type="radio" name="mode" value="audit" checked><span>Pre-Audit Review</span></label>
+<label><input type="radio" name="mode" value="mvp"><span>Web3 / AI MVP Build</span></label>
+</div>
+</fieldset>
+<div class="fg">
+<label class="fl" for="est-stack">Primary Stack</label>
+<select id="est-stack" name="stack" class="inp">
+<option>Solidity / Foundry (EVM)</option>
+<option>Solana Anchor / TypeScript</option>
+<option>Gno.land / Cross-Chain</option>
+</select>
+</div>
+<div class="fg" id="sloc-grp">
+<div class="split"><label class="fl" for="est-sloc">Estimated In-Scope SLOC</label><output class="em mono" id="sloc-out" for="est-sloc">1,200 SLOC</output></div>
+<input id="est-sloc" name="sloc" type="range" min="150" max="4000" step="50" value="1200" class="rng">
+<div class="ticks"><span>150</span><span>500 (Triage)</span><span>1,500 (Sprint)</span><span>4,000 (Full)</span></div>
+</div>
+<div class="fg" id="mvp-grp" hidden>
+<label class="fl" for="est-mvp">MVP Scope</label>
+<select id="est-mvp" name="mvpSize" class="inp">
+<option value="std">Single-Protocol MVP (Contracts + UI + Testnet · 24–48h)</option>
+<option value="combo">MVP + Pre-Audit Invariant Suite Bundle (48h)</option>
+</select>
+</div>
+<div class="fg stack-sm">
+<label class="chk" id="row-tri"><input type="checkbox" id="est-tri"><span>Start with Free Mini-Triage first (<code>$0</code>, public repo <code>&le; 500 SLOC</code>)</span></label>
+<label class="chk" id="row-rev"><input type="checkbox" id="est-rev"><span>Add Fix Re-Verification (<span id="rev-note">+$50 USDC on Sprint; included in Full</span>)</span></label>
+</div>
+<div class="fg">
+<label class="fl" for="est-repo">Repo URL or Short Spec (optional)</label>
+<input id="est-repo" type="text" class="inp mono" placeholder="https://github.com/org/protocol (commit or branch)">
+</div>
+</form>
+<aside class="card pad" aria-live="polite">
+<div class="sum-top">
+<span class="badge badge-em" id="s-badge">FAST PRE-LAUNCH</span>
+<h3 id="s-tier">24h Pre-Audit Sprint</h3>
+<div class="price-row"><span class="price" id="s-price">$199 USDC</span><span class="unit" id="s-sla">Delivery: 24h</span></div>
+</div>
+<ul class="checks sm" id="s-items"></ul>
+<div class="brief">
+<div class="brief-hd"><span>GENERATED SCOPE BRIEF</span><button type="button" class="btn-in mono" id="copy-brief">Copy Brief</button></div>
+        <pre class="brief-pre" id="s-brief"></pre>
+</div>
+<div class="stack-sm">
+<a class="btn btn-p btn-full" id="est-mail" href="mailto:ngominhtam1998@gmail.com?subject=Shield24%20Pre-Audit%20Request">Email Pre-Filled Brief</a>
+<a class="btn btn-s btn-full" href="https://t.me/tamngo225" target="_blank" rel="noopener">Send on Telegram (@tamngo225)</a>
+</div>
+</aside>
+</div>
+</div>
+</section>
+<section id="sample-report" class="sec">
+<div class="wrap">
+<div class="sec-head split-end">
+<div>
+<p class="eyebrow">03 / DELIVERABLE QUALITY SAMPLE</p>
+<h2>Sanitized Pre-Audit Sample Report</h2>
+<p class="sub">Synthetic ERC-4626 async-withdrawal example (<strong>zero confidential client code</strong>). Every paid review ships with root cause, executable Foundry PoC, and minimal unified <code>.patch</code>.</p>
+</div>
+<div class="row-sm">
+<button type="button" class="btn btn-s btn-sm mono" id="copy-rep">Copy Markdown</button>
+<button type="button" class="btn btn-g btn-sm mono" id="expand-rep">Fullscreen Modal</button>
+</div>
+</div>
+<div class="rep card">
+<div class="rep-bar">
+<div class="row-sm" role="tablist" aria-label="Sample audit report sections">
+<button type="button" class="tab on" role="tab" aria-selected="true" id="tf" aria-controls="pf" data-tab="f">01. Finding H-01</button>
+<button type="button" class="tab" role="tab" aria-selected="false" id="tp" aria-controls="pp" data-tab="p">02. Foundry PoC</button>
+<button type="button" class="tab" role="tab" aria-selected="false" id="td" aria-controls="pd" data-tab="d">03. Unified .patch</button>
+</div>
+<span class="stag">SYNTHETIC EXAMPLE · NO CLIENT DATA</span>
+</div>
+<div class="rep-body">
+<div id="pf" role="tabpanel" aria-labelledby="tf" data-panel="f">
+<div class="f-head"><span class="sev">HIGH · H-01</span><h3>Stale Pending Withdrawal Accounting &amp; Rounding Drift Dilute Queued Claimers</h3></div>
+<dl class="mtab">
+<div><dt>Target</dt><dd>src/SyntheticAsyncVault.sol (L118–L164)</dd></div>
+<div><dt>Class</dt><dd>ERC-4626 Accounting / State Machine</dd></div>
+<div><dt>Status</dt><dd class="em">Reproduced (Foundry) + Patched</dd></div>
+<div><dt>Verification</dt><dd>256 runs · 32,768 invariant calls</dd></div>
+</dl>
+<div class="grid-2">
+<div><h4>Root Cause</h4><p><code>requestRedeem(shares)</code> escrows shares and records <code>pendingAssets[user]</code> without burning shares or deducting <code>totalPendingAssets</code> from <code>totalAssets()</code>. Meanwhile <code>previewWithdraw()</code> floors share cost instead of rounding up.</p></div>
+<div><h4>Exploit / Loss Path</h4><p>1) Alice queues a 100k USDC redeem. 2) Bob deposits and calls <code>withdraw()</code> priced over Alice's reserved assets. 3) Double-counted liquidity + floor rounding drain Alice's principal, reverting <code>claimRedeem()</code> with <code>InsufficientLiquidity</code>.</p></div>
+</div>
+<div class="remedy">
+<h4>Remediation Summary</h4>
+<ul>
+<li>Burn queued shares inside <code>requestRedeem()</code> and segregate liabilities via <code>totalPendingAssets</code>.</li>
+<li>Deduct <code>totalPendingAssets</code> inside <code>totalAssets()</code> so committed payouts are never re-priced.</li>
+<li>Enforce caller-unfavorable <code>Math.Rounding.Ceil</code> in <code>previewWithdraw()</code> &amp; <code>previewMint()</code>.</li>
+</ul>
+</div>
+</div>
+<div id="pp" role="tabpanel" aria-labelledby="tp" data-panel="p" hidden>
+<div class="code-hd"><span>test/invariant/SyntheticVault.t.sol</span><span>forge test --match-test test_stalePendingWithdrawal -vvv</span></div>
+        <pre class="code"><code>// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+import "forge-std/Test.sol";
+import {SyntheticAsyncVault} from "../../src/SyntheticAsyncVault.sol";
+contract SyntheticVaultPreAuditTest is Test {
+    SyntheticAsyncVault vault;
+    address alice = makeAddr("alice");
+    address bob   = makeAddr("bob");
+    function test_stalePendingWithdrawalDilutesClaimer() public {
+        _deposit(alice, 100_000e6);
+        vm.prank(alice); vault.requestRedeem(vault.balanceOf(alice));
+        _deposit(bob, 10_000e6);
+        vm.prank(bob); vault.withdraw(vault.maxWithdraw(bob), bob, bob);
+        assertGe(vault.asset().balanceOf(address(vault)), vault.totalPendingAssets(), "INSOLVENT");
+    }
+    function invariant_solvencyCoversQueuedWithdrawals() public view {
+        assertGe(vault.asset().balanceOf(address(vault)), vault.totalPendingAssets(), "vault &lt; queued");
+    }
+}</code></pre>
+        <pre class="term"><span class="red">[FAIL: INSOLVENT]</span> Left: 99090909091 | Right: 100000000000 (shortfall: 909.09 USDC)
+<span class="em">[AFTER PATCH] invariant_solvencyCoversQueuedWithdrawals() (runs: 256, calls: 32768, reverts: 0) PASS</span></pre>
+</div>
+<div id="pd" role="tabpanel" aria-labelledby="td" data-panel="d" hidden>
+<div class="code-hd"><span>patches/H-01-segregate-pending-assets.patch</span><span>git apply --check H-01.patch</span></div>
+        <pre class="code"><code>--- a/src/SyntheticAsyncVault.sol
++++ b/src/SyntheticAsyncVault.sol
+<span class="dh">@@ -94,7 +94,9 @@ contract SyntheticAsyncVault is ERC4626 {</span>
+     function totalAssets() public view override returns (uint256) {
+<span class="dd">-        return IERC20(asset()).balanceOf(address(this));</span>
+<span class="da">+        uint256 bal = IERC20(asset()).balanceOf(address(this));</span>
+<span class="da">+        return bal &gt; totalPendingAssets ? bal - totalPendingAssets : 0;</span>
+     }
+<span class="dh">@@ -118,12 +120,16 @@ contract SyntheticAsyncVault is ERC4626 {</span>
+     function requestRedeem(uint256 shares) external returns (uint256 assets) {
+         assets = previewRedeem(shares);
+<span class="dd">-        _transfer(msg.sender, address(this), shares);</span>
+<span class="da">+        if (assets == 0) revert ZeroAssets();</span>
+<span class="da">+        _burn(msg.sender, shares);</span>
+         pendingAssets[msg.sender] += assets;
+         totalPendingAssets += assets;
+         emit RedeemRequested(msg.sender, shares, assets);
+     }
+<span class="da">+</span>
+<span class="da">+    function previewWithdraw(uint256 assets) public view override returns (uint256) {</span>
+<span class="da">+        return _convertToShares(assets, Math.Rounding.Ceil);</span>
+<span class="da">+    }</span>
+ }</code></pre>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="proof" class="sec sec-alt">
+<div class="wrap">
+<div class="sec-head split-end">
+<div>
+<p class="eyebrow">04 / VERIFIED PUBLIC PROOF OF WORK</p>
+<h2>100% public open-source code &amp; reproducible test suites.</h2>
+<p class="sub">Zero confidential client leaks or unverifiable claims. Inspect real contracts, Foundry fuzz runs, and live apps directly on GitHub.</p>
+</div>
+<div class="row-sm" role="group" aria-label="Filter proof of work">
+<button type="button" class="flt on" data-flt="all" aria-pressed="true">All (6)</button>
+<button type="button" class="flt" data-flt="evm" aria-pressed="false">EVM / Foundry (5)</button>
+<button type="button" class="flt" data-flt="gno" aria-pressed="false">Gno.land (1)</button>
+</div>
+</div>
+<div class="grid-3">
+<article class="card pow" data-ch="evm">
+<div class="split"><h3>EquiPulse</h3><span class="tag">BASE · EVM</span></div>
+<p>Multiplier-aware autonomous research-to-portfolio rebalancing vault for Base B20 tokenized stocks.</p>
+<div class="pills"><span>33/33 Foundry PASS</span><span>3,072 fuzz runs</span></div>
+<div class="plinks"><a href="https://github.com/ngominhtam1998/equipulse" target="_blank" rel="noopener">GitHub &rarr;</a><a href="https://ngominhtam1998.github.io/equipulse/" target="_blank" rel="noopener">Live App &rarr;</a></div>
+</article>
+<article class="card pow" data-ch="evm">
+<div class="split"><h3>StockTranche</h3><span class="tag">BASE · EVM</span></div>
+<p>Corporate-action-immune B20 Senior/Junior equity tranches &amp; buffered collar notes on Base.</p>
+<div class="pills"><span>35/35 Foundry PASS</span><span>3,072 fuzz runs</span></div>
+<div class="plinks"><a href="https://github.com/ngominhtam1998/stocktranche" target="_blank" rel="noopener">GitHub &rarr;</a><a href="https://ngominhtam1998.github.io/stocktranche/" target="_blank" rel="noopener">Live App &rarr;</a></div>
+</article>
+<article class="card pow" data-ch="evm">
+<div class="split"><h3>StockClub</h3><span class="tag">BASE · EVM</span></div>
+<p>Giftable 100% on-chain SVG Base B20 stock collectibles &amp; split-fair holder clubs.</p>
+<div class="pills"><span>34/34 Foundry PASS</span><span>1,600 inv calls</span></div>
+<div class="plinks"><a href="https://github.com/ngominhtam1998/stockclub" target="_blank" rel="noopener">GitHub &rarr;</a><a href="https://ngominhtam1998.github.io/stockclub/" target="_blank" rel="noopener">Live App &rarr;</a></div>
+</article>
+<article class="card pow" data-ch="evm">
+<div class="split"><h3>AegisHSK</h3><span class="tag">HASHKEY · EVM</span></div>
+<p>Non-custodial risk-guarded AI trading vault with on-chain drawdown &amp; position guards on HashKey Chain.</p>
+<div class="pills"><span>30/30 Foundry PASS</span><span>4,000 fuzz runs</span></div>
+<div class="plinks"><a href="https://github.com/ngominhtam1998/aegis-hsk" target="_blank" rel="noopener">GitHub &rarr;</a></div>
+</article>
+<article class="card pow" data-ch="evm">
+<div class="split"><h3>ReactiveSentinel</h3><span class="tag">REACTIVE · OMNI</span></div>
+<p>Cross-chain Reactive Omni smart contract + multi-signal AI DeFi risk guardian for circuit breaking.</p>
+<div class="pills"><span>26/26 Foundry PASS</span><span>Cross-chain Omni</span></div>
+<div class="plinks"><a href="https://github.com/ngominhtam1998/reactive-sentinel" target="_blank" rel="noopener">GitHub &rarr;</a></div>
+</article>
+<article class="card pow" data-ch="gno">
+<div class="split"><h3>StreamCask</h3><span class="tag">GNO.LAND</span></div>
+<p>Composable per-second <code>ugnot</code> payment streaming, cliff vesting &amp; zero-dust atomic payroll protocol.</p>
+<div class="pills"><span>31/31 Gno PASS</span><span>Zero-dust accounting</span></div>
+<div class="plinks"><a href="https://github.com/ngominhtam1998/streamcask" target="_blank" rel="noopener">GitHub &rarr;</a><a href="https://ngominhtam1998.github.io/streamcask/" target="_blank" rel="noopener">Live App &rarr;</a></div>
+</article>
+</div>
+</div>
+</section>
+<section id="engage" class="sec">
+<div class="wrap">
+<div class="sec-head">
+<p class="eyebrow">05 / DIRECT ENGAGEMENT &amp; SETTLEMENT</p>
+<h2>Start directly with the engineer doing the work.</h2>
+<p class="sub">Zero intermediaries, zero Stripe fees. Send your repo or spec to confirm scope and start the 24-hour clock.</p>
+</div>
+<ol class="steps">
+<li class="card"><span class="em">01</span><h3>Send Repo or Spec</h3><p>DM on Telegram or email repo + commit hash (or request the <code>$0</code> mini-triage first).</p></li>
+<li class="card"><span class="em">02</span><h3>Confirm Scope</h3><p>Receive written SLOC verification, fixed USDC quote, and exact 24h delivery timestamp.</p></li>
+<li class="card"><span class="em">03</span><h3>Settle USDC / USDT</h3><p>Pay on Base/EVM or Solana <strong>only after</strong> scope confirmation / invoice.</p></li>
+<li class="card"><span class="em">04</span><h3>24h Delivery</h3><p>Markdown report, executable Foundry/Node tests, and clean <code>.patch</code> diffs (or live MVP).</p></li>
+</ol>
+<div class="grid-eng">
+<div class="card pad">
+<h3 class="kicker">Direct Channels</h3>
+<ul class="clist mono">
+<li><span class="ck">TELEGRAM</span><a href="https://t.me/tamngo225" target="_blank" rel="noopener">@tamngo225 &rarr;</a><button type="button" class="btn-in mono" data-copy="@tamngo225" aria-label="Copy Telegram @tamngo225">Copy</button></li>
+<li><span class="ck">EMAIL</span><a href="mailto:ngominhtam1998@gmail.com?subject=Shield24%20Pre-Audit%20Request">ngominhtam1998@gmail.com</a><button type="button" class="btn-in mono" data-copy="ngominhtam1998@gmail.com" aria-label="Copy email">Copy</button></li>
+<li><span class="ck">GITHUB</span><a href="https://github.com/ngominhtam1998" target="_blank" rel="noopener">github.com/ngominhtam1998 &rarr;</a><span class="ck">UTC+7</span></li>
+</ul>
+</div>
+<div class="card pad">
+<h3 class="kicker">Direct USDC / USDT Payout Wallets</h3>
+<p class="warn" role="note"><strong>NOTICE:</strong> Pay only after written scope confirmation / invoice. Never send unsolicited funds.</p>
+<div class="stack-sm">
+<div class="wrow">
+<div><span class="wnet">BASE / EVM (USDC · USDT)</span><code class="waddr">0x36EeFd4D999c94d2d6b06A957Eb1313f5583663a</code></div>
+<button type="button" class="btn btn-s btn-sm mono" data-copy="0x36EeFd4D999c94d2d6b06A957Eb1313f5583663a" aria-label="Copy Base EVM wallet">Copy</button>
+</div>
+<div class="wrow">
+<div><span class="wnet">SOLANA (USDC · USDT)</span><code class="waddr">ChCAbeUpAeUzqMcenPdjF95rj6hZRayYmpvZV4ZawAKT</code></div>
+<button type="button" class="btn btn-s btn-sm mono" data-copy="ChCAbeUpAeUzqMcenPdjF95rj6hZRayYmpvZV4ZawAKT" aria-label="Copy Solana wallet">Copy</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="ft">
+<div class="wrap ft-in">
+<div><strong>SHIELD<span class="em">24</span></strong><span class="sep">·</span>Solo practice by Ngo Minh Tam (Vietnam, UTC+7)</div>
+<div class="row-sm"><a href="https://github.com/ngominhtam1998/shield24h" target="_blank" rel="noopener">Repo</a><a href="https://github.com/ngominhtam1998/shield24h/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a><a href="#top">Top &uarr;</a></div>
+</div>
+<div class="wrap"><p class="disc">Honest scope disclosure: Shield24 provides independent pre-audit reviews, executable test suites, and MVP engineering. Pre-audits materially reduce launch risk and catch accounting/state bugs early, but do not guarantee immunity against undiscovered zero-day vulnerabilities.</p></div>
+</footer>
+<dialog id="rep-modal" class="modal" aria-labelledby="m-title">
+<div class="m-hd">
+<div><span class="stag">SYNTHETIC SANITIZED SAMPLE</span><h2 id="m-title">Shield24 Pre-Audit Deliverable Viewer</h2></div>
+<div class="row-sm"><button type="button" class="btn btn-s btn-sm mono" id="m-copy">Copy Markdown</button><button type="button" class="btn btn-g btn-sm mono" id="m-close" aria-label="Close modal">Close (Esc)</button></div>
+</div>
+<div id="m-slot"></div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
